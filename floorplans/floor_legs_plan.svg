@@ -1,118 +1,123 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 964 1020" width="964" height="1020" font-family="Helvetica, Arial, sans-serif">
-<rect width="964" height="1020" fill="#fff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 964 1180" width="964" height="1180" font-family="Helvetica, Arial, sans-serif">
+<rect width="964" height="1180" fill="#fff"/>
 <defs><pattern id="h" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="10" height="10" fill="#f3efe6"/><line x1="0" y1="0" x2="0" y2="10" stroke="#c9bfa8" stroke-width="3"/></pattern></defs>
 <text x="40" y="40" font-size="22" font-weight="700" fill="#222">Cabinet legs, floor stop line &amp; windows — east and south walls</text>
 <text x="40" y="64" font-size="13" fill="#555">Estimate for IKEA SEKTION base cabinets on legs (±1"). Red dots = legs. Green = LVP goes here. Hatched = no flooring needed (under cabinets).</text>
-<rect x="120" y="136" width="656" height="708" fill="#e3f3e1"/>
-<rect x="690.0" y="138.0" width="86.0" height="706.0" fill="url(#h)" stroke="none"/>
-<rect x="380" y="758.0" width="310.0" height="86.0" fill="url(#h)" stroke="none"/>
-<rect x="680" y="138.0" width="96" height="96" fill="none" stroke="#333" stroke-width="1.5" stroke-dasharray="5 3"/>
-<text x="728.0" y="191.0" font-size="14" font-weight="700" fill="#333" text-anchor="middle">#1</text>
-<rect x="680" y="234.0" width="96" height="96" fill="none" stroke="#333" stroke-width="1.5" stroke-dasharray="5 3"/>
-<text x="728.0" y="287.0" font-size="14" font-weight="700" fill="#333" text-anchor="middle">#2</text>
-<rect x="680" y="330.0" width="96" height="144" fill="none" stroke="#333" stroke-width="1.5" stroke-dasharray="5 3"/>
-<text x="728.0" y="407.0" font-size="14" font-weight="700" fill="#333" text-anchor="middle">#3 (stovetop)</text>
-<rect x="680" y="474.0" width="96" height="60" fill="none" stroke="#333" stroke-width="1.5" stroke-dasharray="5 3"/>
-<text x="728.0" y="509.0" font-size="14" font-weight="700" fill="#333" text-anchor="middle">#4</text>
-<rect x="680" y="534.0" width="96" height="120" fill="none" stroke="#333" stroke-width="1.5" stroke-dasharray="5 3"/>
-<text x="728.0" y="599.0" font-size="14" font-weight="700" fill="#333" text-anchor="middle">#5</text>
-<rect x="680" y="656" width="96" height="188" fill="none" stroke="#333" stroke-width="1.5" stroke-dasharray="5 3"/>
-<text x="728.0" y="755.0" font-size="14" font-weight="700" fill="#333" text-anchor="middle">#6</text>
-<rect x="596" y="748" width="72" height="96" fill="none" stroke="#333" stroke-width="1.5" stroke-dasharray="5 3"/>
-<text x="632.0" y="801.0" font-size="14" font-weight="700" fill="#333" text-anchor="middle">#7</text>
-<rect x="452" y="748" width="144" height="96" fill="none" stroke="#333" stroke-width="1.5" stroke-dasharray="5 3"/>
-<text x="524.0" y="801.0" font-size="14" font-weight="700" fill="#333" text-anchor="middle">#8</text>
-<rect x="380" y="748" width="72" height="96" fill="none" stroke="#333" stroke-width="1.5" stroke-dasharray="5 3"/>
-<text x="416.0" y="801.0" font-size="14" font-weight="700" fill="#333" text-anchor="middle">#9</text>
-<rect x="284" y="748" width="96" height="96" fill="none" stroke="#2e6f9e" stroke-width="1.5" stroke-dasharray="5 3"/>
-<text x="332" y="788" font-size="13" font-weight="700" fill="#1f4e6b" text-anchor="middle">DW</text><text x="332" y="808" font-size="10" fill="#1f4e6b" text-anchor="middle">floor all the</text><text x="332" y="820" font-size="10" fill="#1f4e6b" text-anchor="middle">way to the wall</text>
-<circle cx="764" cy="144.0" r="5" fill="#c0392b"/>
-<circle cx="694.0" cy="144.0" r="5" fill="#c0392b"/>
-<circle cx="764" cy="228.0" r="5" fill="#c0392b"/>
-<circle cx="694.0" cy="228.0" r="5" fill="#c0392b"/>
-<circle cx="764" cy="240.0" r="5" fill="#c0392b"/>
-<circle cx="694.0" cy="240.0" r="5" fill="#c0392b"/>
-<circle cx="764" cy="324.0" r="5" fill="#c0392b"/>
-<circle cx="694.0" cy="324.0" r="5" fill="#c0392b"/>
-<circle cx="764" cy="336.0" r="5" fill="#c0392b"/>
-<circle cx="694.0" cy="336.0" r="5" fill="#c0392b"/>
-<circle cx="764" cy="468.0" r="5" fill="#c0392b"/>
-<circle cx="694.0" cy="468.0" r="5" fill="#c0392b"/>
-<circle cx="764" cy="402.0" r="5" fill="#c0392b"/>
-<circle cx="694.0" cy="402.0" r="5" fill="#c0392b"/>
-<circle cx="764" cy="480.0" r="5" fill="#c0392b"/>
-<circle cx="694.0" cy="480.0" r="5" fill="#c0392b"/>
-<circle cx="764" cy="528.0" r="5" fill="#c0392b"/>
-<circle cx="694.0" cy="528.0" r="5" fill="#c0392b"/>
-<circle cx="764" cy="540.0" r="5" fill="#c0392b"/>
-<circle cx="694.0" cy="540.0" r="5" fill="#c0392b"/>
-<circle cx="764" cy="648.0" r="5" fill="#c0392b"/>
-<circle cx="694.0" cy="648.0" r="5" fill="#c0392b"/>
-<circle cx="764" cy="594.0" r="5" fill="#c0392b"/>
-<circle cx="694.0" cy="594.0" r="5" fill="#c0392b"/>
-<circle cx="764" cy="662.0" r="5" fill="#c0392b"/>
-<circle cx="694.0" cy="662.0" r="5" fill="#c0392b"/>
-<circle cx="764" cy="838.0" r="5" fill="#c0392b"/>
-<circle cx="694.0" cy="838.0" r="5" fill="#c0392b"/>
-<circle cx="764" cy="750.0" r="5" fill="#c0392b"/>
-<circle cx="694.0" cy="750.0" r="5" fill="#c0392b"/>
-<circle cx="662.0" cy="832" r="5" fill="#c0392b"/>
-<circle cx="662.0" cy="762.0" r="5" fill="#c0392b"/>
-<circle cx="602.0" cy="832" r="5" fill="#c0392b"/>
-<circle cx="602.0" cy="762.0" r="5" fill="#c0392b"/>
-<circle cx="590.0" cy="832" r="5" fill="#c0392b"/>
-<circle cx="590.0" cy="762.0" r="5" fill="#c0392b"/>
-<circle cx="458.0" cy="832" r="5" fill="#c0392b"/>
-<circle cx="458.0" cy="762.0" r="5" fill="#c0392b"/>
-<circle cx="524.0" cy="832" r="5" fill="#c0392b"/>
-<circle cx="524.0" cy="762.0" r="5" fill="#c0392b"/>
-<circle cx="446.0" cy="832" r="5" fill="#c0392b"/>
-<circle cx="446.0" cy="762.0" r="5" fill="#c0392b"/>
-<circle cx="386.0" cy="832" r="5" fill="#c0392b"/>
-<circle cx="386.0" cy="762.0" r="5" fill="#c0392b"/>
-<line x1="690.0" y1="138.0" x2="690.0" y2="758.0" stroke="#2c7a2c" stroke-width="3"/>
-<line x1="690.0" y1="758.0" x2="380" y2="758.0" stroke="#2c7a2c" stroke-width="3"/>
-<text x="682.0" y="376" font-size="13" font-weight="700" fill="#2c7a2c" text-anchor="end">FLOOR STOPS 21.5" FROM EAST WALL →</text>
-<text x="536" y="730.0" font-size="13" font-weight="700" fill="#2c7a2c" text-anchor="middle">FLOOR STOPS 21.5" FROM SOUTH WALL</text>
-<line x1="776" y1="136" x2="776" y2="844" stroke="#222" stroke-width="8"/><line x1="776" y1="844" x2="282.0" y2="844" stroke="#222" stroke-width="8"/>
-<rect x="770" y="150.0" width="12" height="144.0" fill="#cfe4f2" stroke="#2e6f9e" stroke-width="2"/>
-<line x1="776" y1="150.0" x2="656" y2="150.0" stroke="#2e6f9e" stroke-width="1.5" stroke-dasharray="6 4"/>
-<line x1="776" y1="294.0" x2="656" y2="294.0" stroke="#2e6f9e" stroke-width="1.5" stroke-dasharray="6 4"/>
-<text x="798" y="222.0" font-size="13" font-weight="700" fill="#2e6f9e" transform="rotate(90 798 222.0)" text-anchor="middle">WINDOW B–C · 36" · 3.5"–39.5" from A</text>
-<rect x="770" y="508" width="12" height="144" fill="#cfe4f2" stroke="#2e6f9e" stroke-width="2"/>
-<line x1="776" y1="508" x2="656" y2="508" stroke="#2e6f9e" stroke-width="1.5" stroke-dasharray="6 4"/>
-<line x1="776" y1="652" x2="656" y2="652" stroke="#2e6f9e" stroke-width="1.5" stroke-dasharray="6 4"/>
-<text x="798" y="580.0" font-size="13" font-weight="700" fill="#2e6f9e" transform="rotate(90 798 580.0)" text-anchor="middle">WINDOW F–G · 36" · 93"–129" from A</text>
-<rect x="460" y="838" width="128" height="12" fill="#cfe4f2" stroke="#2e6f9e" stroke-width="2"/>
-<line x1="588" y1="844" x2="588" y2="724" stroke="#2e6f9e" stroke-width="1.5" stroke-dasharray="6 4"/>
-<line x1="460" y1="844" x2="460" y2="724" stroke="#2e6f9e" stroke-width="1.5" stroke-dasharray="6 4"/>
-<text x="524.0" y="888" font-size="13" font-weight="700" fill="#2e6f9e" text-anchor="middle">SINK WINDOW 32" · 47"–79" from H</text>
-<rect x="688" y="330.0" width="80" height="144" fill="none" stroke="#555" stroke-width="2"/>
-<text x="674" y="142.0" font-size="10" fill="#333" text-anchor="end">0.5"</text>
-<text x="674" y="238.0" font-size="10" fill="#333" text-anchor="end">24.5"</text>
-<text x="674" y="334.0" font-size="10" fill="#333" text-anchor="end">48.5"</text>
-<text x="674" y="478.0" font-size="10" fill="#333" text-anchor="end">84.5"</text>
-<text x="674" y="538.0" font-size="10" fill="#333" text-anchor="end">99.5"</text>
-<text x="674" y="652.0" font-size="10" fill="#333" text-anchor="end">129.5" | 130" corner</text>
-<text x="668" y="744" font-size="10" fill="#333" text-anchor="middle">27"</text>
-<text x="596" y="744" font-size="10" fill="#333" text-anchor="middle">45"</text>
-<text x="596" y="744" font-size="10" fill="#333" text-anchor="middle">45"</text>
-<text x="452" y="744" font-size="10" fill="#333" text-anchor="middle">81"</text>
-<text x="452" y="744" font-size="10" fill="#333" text-anchor="middle">81"</text>
-<text x="380" y="744" font-size="10" fill="#333" text-anchor="middle">99"</text>
-<circle cx="776" cy="136" r="5" fill="#222"/><text x="786" y="130" font-size="15" font-weight="700" fill="#222">A</text>
-<circle cx="776" cy="150.0" r="5" fill="#222"/><text x="786" y="144.0" font-size="15" font-weight="700" fill="#222">B</text>
-<circle cx="776" cy="294.0" r="5" fill="#222"/><text x="786" y="288.0" font-size="15" font-weight="700" fill="#222">C</text>
-<circle cx="776" cy="330.0" r="5" fill="#222"/><text x="786" y="324.0" font-size="15" font-weight="700" fill="#222">D</text>
-<circle cx="776" cy="474.0" r="5" fill="#222"/><text x="786" y="468.0" font-size="15" font-weight="700" fill="#222">E</text>
-<circle cx="776" cy="508" r="5" fill="#222"/><text x="786" y="502" font-size="15" font-weight="700" fill="#222">F</text>
-<circle cx="776" cy="652" r="5" fill="#222"/><text x="786" y="646" font-size="15" font-weight="700" fill="#222">G</text>
-<circle cx="776" cy="844" r="5" fill="#222"/><text x="786" y="862" font-size="15" font-weight="700" fill="#222">H</text>
-<circle cx="596" cy="844" r="5" fill="#222"/><text x="606" y="862" font-size="15" font-weight="700" fill="#222">I</text>
-<circle cx="452" cy="844" r="5" fill="#222"/><text x="462" y="862" font-size="15" font-weight="700" fill="#222">J</text>
-<circle cx="282.0" cy="844" r="5" fill="#222"/><text x="292.0" y="862" font-size="15" font-weight="700" fill="#222">K</text>
-<text x="176" y="256" font-size="13" fill="#2c7a2c">LVP everywhere in green,</text><text x="176" y="272" font-size="13" fill="#2c7a2c">incl. pantry, fridge alcove,</text><text x="176" y="288" font-size="13" fill="#2c7a2c">up to the west-wall raised box</text>
-<text x="40" y="940" font-size="12" fill="#555">Blue = windows (dashed lines carry the window edges across the cabinets). Small numbers = cabinet edges in inches from A (east wall) or from H (south wall).</text>
-<text x="40" y="960" font-size="12" fill="#555">Legs (est.): 1½" in from each cabinet side, 3" from the wall and 3½" behind the cabinet front (≈ 20½" from the wall); 30"+ cabinets get a middle pair.</text>
-<text x="40" y="980" font-size="12" fill="#555">Floor stops 21½" from the wall — about 1" in front of the front legs — and the toe kick (≈ 22" from the wall) covers the edge and the ¼" expansion gap.</text>
+<rect x="120" y="136" width="656" height="868" fill="#e3f3e1"/>
+<line x1="120" y1="296" x2="656" y2="296" stroke="#9bbf98" stroke-dasharray="8 6"/>
+<text x="416" y="208" font-size="16" font-weight="700" fill="#2c7a2c" text-anchor="middle">DINING ROOM — floor runs all the way to the east wall</text>
+<text x="416" y="232" font-size="12" fill="#2c7a2c" text-anchor="middle">(¼" gap at the wall, hidden by baseboard / shoe molding)</text>
+<line x1="776" y1="136" x2="776" y2="296" stroke="#222" stroke-width="8"/>
+<rect x="690.0" y="298.0" width="86.0" height="706.0" fill="url(#h)" stroke="none"/>
+<rect x="380" y="918.0" width="310.0" height="86.0" fill="url(#h)" stroke="none"/>
+<rect x="680" y="298.0" width="96" height="96" fill="none" stroke="#333" stroke-width="1.5" stroke-dasharray="5 3"/>
+<text x="728.0" y="351.0" font-size="14" font-weight="700" fill="#333" text-anchor="middle">#1</text>
+<rect x="680" y="394.0" width="96" height="96" fill="none" stroke="#333" stroke-width="1.5" stroke-dasharray="5 3"/>
+<text x="728.0" y="447.0" font-size="14" font-weight="700" fill="#333" text-anchor="middle">#2</text>
+<rect x="680" y="490.0" width="96" height="144" fill="none" stroke="#333" stroke-width="1.5" stroke-dasharray="5 3"/>
+<text x="728.0" y="567.0" font-size="14" font-weight="700" fill="#333" text-anchor="middle">#3 (stovetop)</text>
+<rect x="680" y="634.0" width="96" height="60" fill="none" stroke="#333" stroke-width="1.5" stroke-dasharray="5 3"/>
+<text x="728.0" y="669.0" font-size="14" font-weight="700" fill="#333" text-anchor="middle">#4</text>
+<rect x="680" y="694.0" width="96" height="120" fill="none" stroke="#333" stroke-width="1.5" stroke-dasharray="5 3"/>
+<text x="728.0" y="759.0" font-size="14" font-weight="700" fill="#333" text-anchor="middle">#5</text>
+<rect x="680" y="816" width="96" height="188" fill="none" stroke="#333" stroke-width="1.5" stroke-dasharray="5 3"/>
+<text x="728.0" y="915.0" font-size="14" font-weight="700" fill="#333" text-anchor="middle">#6</text>
+<rect x="596" y="908" width="72" height="96" fill="none" stroke="#333" stroke-width="1.5" stroke-dasharray="5 3"/>
+<text x="632.0" y="961.0" font-size="14" font-weight="700" fill="#333" text-anchor="middle">#7</text>
+<rect x="452" y="908" width="144" height="96" fill="none" stroke="#333" stroke-width="1.5" stroke-dasharray="5 3"/>
+<text x="524.0" y="961.0" font-size="14" font-weight="700" fill="#333" text-anchor="middle">#8</text>
+<rect x="380" y="908" width="72" height="96" fill="none" stroke="#333" stroke-width="1.5" stroke-dasharray="5 3"/>
+<text x="416.0" y="961.0" font-size="14" font-weight="700" fill="#333" text-anchor="middle">#9</text>
+<rect x="284" y="908" width="96" height="96" fill="none" stroke="#2e6f9e" stroke-width="1.5" stroke-dasharray="5 3"/>
+<text x="332" y="948" font-size="13" font-weight="700" fill="#1f4e6b" text-anchor="middle">DW</text><text x="332" y="968" font-size="10" fill="#1f4e6b" text-anchor="middle">floor all the</text><text x="332" y="980" font-size="10" fill="#1f4e6b" text-anchor="middle">way to the wall</text>
+<circle cx="764" cy="304.0" r="5" fill="#c0392b"/>
+<circle cx="694.0" cy="304.0" r="5" fill="#c0392b"/>
+<circle cx="764" cy="388.0" r="5" fill="#c0392b"/>
+<circle cx="694.0" cy="388.0" r="5" fill="#c0392b"/>
+<circle cx="764" cy="400.0" r="5" fill="#c0392b"/>
+<circle cx="694.0" cy="400.0" r="5" fill="#c0392b"/>
+<circle cx="764" cy="484.0" r="5" fill="#c0392b"/>
+<circle cx="694.0" cy="484.0" r="5" fill="#c0392b"/>
+<circle cx="764" cy="496.0" r="5" fill="#c0392b"/>
+<circle cx="694.0" cy="496.0" r="5" fill="#c0392b"/>
+<circle cx="764" cy="628.0" r="5" fill="#c0392b"/>
+<circle cx="694.0" cy="628.0" r="5" fill="#c0392b"/>
+<circle cx="764" cy="562.0" r="5" fill="#c0392b"/>
+<circle cx="694.0" cy="562.0" r="5" fill="#c0392b"/>
+<circle cx="764" cy="640.0" r="5" fill="#c0392b"/>
+<circle cx="694.0" cy="640.0" r="5" fill="#c0392b"/>
+<circle cx="764" cy="688.0" r="5" fill="#c0392b"/>
+<circle cx="694.0" cy="688.0" r="5" fill="#c0392b"/>
+<circle cx="764" cy="700.0" r="5" fill="#c0392b"/>
+<circle cx="694.0" cy="700.0" r="5" fill="#c0392b"/>
+<circle cx="764" cy="808.0" r="5" fill="#c0392b"/>
+<circle cx="694.0" cy="808.0" r="5" fill="#c0392b"/>
+<circle cx="764" cy="754.0" r="5" fill="#c0392b"/>
+<circle cx="694.0" cy="754.0" r="5" fill="#c0392b"/>
+<circle cx="764" cy="822.0" r="5" fill="#c0392b"/>
+<circle cx="694.0" cy="822.0" r="5" fill="#c0392b"/>
+<circle cx="764" cy="998.0" r="5" fill="#c0392b"/>
+<circle cx="694.0" cy="998.0" r="5" fill="#c0392b"/>
+<circle cx="764" cy="910.0" r="5" fill="#c0392b"/>
+<circle cx="694.0" cy="910.0" r="5" fill="#c0392b"/>
+<circle cx="662.0" cy="992" r="5" fill="#c0392b"/>
+<circle cx="662.0" cy="922.0" r="5" fill="#c0392b"/>
+<circle cx="602.0" cy="992" r="5" fill="#c0392b"/>
+<circle cx="602.0" cy="922.0" r="5" fill="#c0392b"/>
+<circle cx="590.0" cy="992" r="5" fill="#c0392b"/>
+<circle cx="590.0" cy="922.0" r="5" fill="#c0392b"/>
+<circle cx="458.0" cy="992" r="5" fill="#c0392b"/>
+<circle cx="458.0" cy="922.0" r="5" fill="#c0392b"/>
+<circle cx="524.0" cy="992" r="5" fill="#c0392b"/>
+<circle cx="524.0" cy="922.0" r="5" fill="#c0392b"/>
+<circle cx="446.0" cy="992" r="5" fill="#c0392b"/>
+<circle cx="446.0" cy="922.0" r="5" fill="#c0392b"/>
+<circle cx="386.0" cy="992" r="5" fill="#c0392b"/>
+<circle cx="386.0" cy="922.0" r="5" fill="#c0392b"/>
+<polyline points="776,298.0 690.0,298.0 690.0,918.0" fill="none" stroke="#2c7a2c" stroke-width="3"/>
+<text x="682.0" y="272" font-size="11" font-weight="700" fill="#2c7a2c" text-anchor="end">At A: floor runs up to the open end of cabinet #1; the finished end panel sits on the floor</text>
+<line x1="690.0" y1="918.0" x2="380" y2="918.0" stroke="#2c7a2c" stroke-width="3"/>
+<text x="682.0" y="536" font-size="13" font-weight="700" fill="#2c7a2c" text-anchor="end">FLOOR STOPS 21.5" FROM EAST WALL →</text>
+<text x="536" y="890.0" font-size="13" font-weight="700" fill="#2c7a2c" text-anchor="middle">FLOOR STOPS 21.5" FROM SOUTH WALL</text>
+<line x1="776" y1="296" x2="776" y2="1004" stroke="#222" stroke-width="8"/><line x1="776" y1="1004" x2="282.0" y2="1004" stroke="#222" stroke-width="8"/>
+<rect x="770" y="310.0" width="12" height="144.0" fill="#cfe4f2" stroke="#2e6f9e" stroke-width="2"/>
+<line x1="776" y1="310.0" x2="656" y2="310.0" stroke="#2e6f9e" stroke-width="1.5" stroke-dasharray="6 4"/>
+<line x1="776" y1="454.0" x2="656" y2="454.0" stroke="#2e6f9e" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="798" y="382.0" font-size="13" font-weight="700" fill="#2e6f9e" transform="rotate(90 798 382.0)" text-anchor="middle">WINDOW B–C · 36" · 3.5"–39.5" from A</text>
+<rect x="770" y="668" width="12" height="144" fill="#cfe4f2" stroke="#2e6f9e" stroke-width="2"/>
+<line x1="776" y1="668" x2="656" y2="668" stroke="#2e6f9e" stroke-width="1.5" stroke-dasharray="6 4"/>
+<line x1="776" y1="812" x2="656" y2="812" stroke="#2e6f9e" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="798" y="740.0" font-size="13" font-weight="700" fill="#2e6f9e" transform="rotate(90 798 740.0)" text-anchor="middle">WINDOW F–G · 36" · 93"–129" from A</text>
+<rect x="460" y="998" width="128" height="12" fill="#cfe4f2" stroke="#2e6f9e" stroke-width="2"/>
+<line x1="588" y1="1004" x2="588" y2="884" stroke="#2e6f9e" stroke-width="1.5" stroke-dasharray="6 4"/>
+<line x1="460" y1="1004" x2="460" y2="884" stroke="#2e6f9e" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="524.0" y="1048" font-size="13" font-weight="700" fill="#2e6f9e" text-anchor="middle">SINK WINDOW 32" · 47"–79" from H</text>
+<rect x="688" y="490.0" width="80" height="144" fill="none" stroke="#555" stroke-width="2"/>
+<text x="674" y="302.0" font-size="10" fill="#333" text-anchor="end">0.5"</text>
+<text x="674" y="398.0" font-size="10" fill="#333" text-anchor="end">24.5"</text>
+<text x="674" y="494.0" font-size="10" fill="#333" text-anchor="end">48.5"</text>
+<text x="674" y="638.0" font-size="10" fill="#333" text-anchor="end">84.5"</text>
+<text x="674" y="698.0" font-size="10" fill="#333" text-anchor="end">99.5"</text>
+<text x="674" y="812.0" font-size="10" fill="#333" text-anchor="end">129.5" | 130" corner</text>
+<text x="668" y="904" font-size="10" fill="#333" text-anchor="middle">27"</text>
+<text x="596" y="904" font-size="10" fill="#333" text-anchor="middle">45"</text>
+<text x="596" y="904" font-size="10" fill="#333" text-anchor="middle">45"</text>
+<text x="452" y="904" font-size="10" fill="#333" text-anchor="middle">81"</text>
+<text x="452" y="904" font-size="10" fill="#333" text-anchor="middle">81"</text>
+<text x="380" y="904" font-size="10" fill="#333" text-anchor="middle">99"</text>
+<circle cx="776" cy="296" r="5" fill="#222"/><text x="786" y="290" font-size="15" font-weight="700" fill="#222">A</text>
+<circle cx="776" cy="310.0" r="5" fill="#222"/><text x="786" y="304.0" font-size="15" font-weight="700" fill="#222">B</text>
+<circle cx="776" cy="454.0" r="5" fill="#222"/><text x="786" y="448.0" font-size="15" font-weight="700" fill="#222">C</text>
+<circle cx="776" cy="490.0" r="5" fill="#222"/><text x="786" y="484.0" font-size="15" font-weight="700" fill="#222">D</text>
+<circle cx="776" cy="634.0" r="5" fill="#222"/><text x="786" y="628.0" font-size="15" font-weight="700" fill="#222">E</text>
+<circle cx="776" cy="668" r="5" fill="#222"/><text x="786" y="662" font-size="15" font-weight="700" fill="#222">F</text>
+<circle cx="776" cy="812" r="5" fill="#222"/><text x="786" y="806" font-size="15" font-weight="700" fill="#222">G</text>
+<circle cx="776" cy="1004" r="5" fill="#222"/><text x="786" y="1022" font-size="15" font-weight="700" fill="#222">H</text>
+<circle cx="596" cy="1004" r="5" fill="#222"/><text x="606" y="1022" font-size="15" font-weight="700" fill="#222">I</text>
+<circle cx="452" cy="1004" r="5" fill="#222"/><text x="462" y="1022" font-size="15" font-weight="700" fill="#222">J</text>
+<circle cx="282.0" cy="1004" r="5" fill="#222"/><text x="292.0" y="1022" font-size="15" font-weight="700" fill="#222">K</text>
+<text x="176" y="416" font-size="13" fill="#2c7a2c">LVP everywhere in green,</text><text x="176" y="432" font-size="13" fill="#2c7a2c">incl. pantry, fridge alcove,</text><text x="176" y="448" font-size="13" fill="#2c7a2c">up to the west-wall raised box</text>
+<text x="40" y="1100" font-size="12" fill="#555">Blue = windows (dashed lines carry the window edges across the cabinets). Small numbers = cabinet edges in inches from A (east wall) or from H (south wall).</text>
+<text x="40" y="1120" font-size="12" fill="#555">Legs (est.): 1½" in from each cabinet side, 3" from the wall and 3½" behind the cabinet front (≈ 20½" from the wall); 30"+ cabinets get a middle pair.</text>
+<text x="40" y="1140" font-size="12" fill="#555">Floor stops 21½" from the wall — about 1" in front of the front legs — and the toe kick (≈ 22" from the wall) covers the edge and the ¼" expansion gap.</text>
 </svg>

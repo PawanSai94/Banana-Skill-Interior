@@ -3,14 +3,18 @@ S=4; M=120
 EAST=[("1",0.5,24),("2",24.5,24),("3",48.5,36),("4",84.5,15),("5",99.5,30),("6",130,47)]   # (num, start y, width) along east wall
 SOUTH=[("7",27,18),("8",45,36),("9",81,18)]  # (num, start from H going west, width)
 DEPTH=24; FRONT_IN=3.5; BACK_IN=3; SIDE_IN=1.5; STOP=21.5
-W=int((164+2)*S+2*M)+60; H=int(185*S+2*M)+40
+W=int((164+2)*S+2*M)+60; H=int(225*S+2*M)+40
 X=lambda x: M+(x+164)*S
-Y=lambda y: M+(y+4)*S
+Y=lambda y: M+(y+44)*S
 o=[f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" font-family="Helvetica, Arial, sans-serif">',f'<rect width="{W}" height="{H}" fill="#fff"/>',
 f'<text x="40" y="40" font-size="22" font-weight="700" fill="#222">Cabinet legs, floor stop line &amp; windows — east and south walls</text>',
 f'<text x="40" y="64" font-size="13" fill="#555">Estimate for IKEA SEKTION base cabinets on legs (±1"). Red dots = legs. Green = LVP goes here. Hatched = no flooring needed (under cabinets).</text>']
 # finished floor area (whole room region shown) green
-o.append(f'<rect x="{X(-164)}" y="{Y(0)}" width="{164*S}" height="{177*S}" fill="#e3f3e1"/>')
+o.append(f'<rect x="{X(-164)}" y="{Y(-40)}" width="{164*S}" height="{217*S}" fill="#e3f3e1"/>')
+o.append(f'<line x1="{X(-164)}" y1="{Y(0)}" x2="{X(-30)}" y2="{Y(0)}" stroke="#9bbf98" stroke-dasharray="8 6"/>')
+o.append(f'<text x="{X(-90)}" y="{Y(-22)}" font-size="16" font-weight="700" fill="#2c7a2c" text-anchor="middle">DINING ROOM — floor runs all the way to the east wall</text>')
+o.append(f'<text x="{X(-90)}" y="{Y(-16)}" font-size="12" fill="#2c7a2c" text-anchor="middle">(¼" gap at the wall, hidden by baseboard / shoe molding)</text>')
+o.append(f'<line x1="{X(0)}" y1="{Y(-40)}" x2="{X(0)}" y2="{Y(0)}" stroke="#222" stroke-width="8"/>')
 # cabinet footprints (no floor zone up to STOP)
 def nofloor(x0,y0,x1,y1):
     o.append(f'<rect x="{X(min(x0,x1))}" y="{Y(min(y0,y1))}" width="{abs(x1-x0)*S}" height="{abs(y1-y0)*S}" fill="url(#h)" stroke="none"/>')
@@ -39,7 +43,8 @@ o.append(f'<rect x="{X(-123)}" y="{Y(177-DEPTH)}" width="{24*S}" height="{DEPTH*
 o.append(f'<text x="{X(-111)}" y="{Y(177-14)}" font-size="13" font-weight="700" fill="#1f4e6b" text-anchor="middle">DW</text><text x="{X(-111)}" y="{Y(177-9)}" font-size="10" fill="#1f4e6b" text-anchor="middle">floor all the</text><text x="{X(-111)}" y="{Y(177-6)}" font-size="10" fill="#1f4e6b" text-anchor="middle">way to the wall</text>')
 for xx,yy in legs: o.append(f'<circle cx="{X(xx)}" cy="{Y(yy)}" r="5" fill="#c0392b"/>')
 # stop lines
-o.append(f'<line x1="{X(-STOP)}" y1="{Y(0.5)}" x2="{X(-STOP)}" y2="{Y(177-STOP)}" stroke="#2c7a2c" stroke-width="3"/>')
+o.append(f'<polyline points="{X(0)},{Y(0.5)} {X(-STOP)},{Y(0.5)} {X(-STOP)},{Y(177-STOP)}" fill="none" stroke="#2c7a2c" stroke-width="3"/>')
+o.append(f'<text x="{X(-STOP)-8}" y="{Y(-6)}" font-size="11" font-weight="700" fill="#2c7a2c" text-anchor="end">At A: floor runs up to the open end of cabinet #1; the finished end panel sits on the floor</text>')
 o.append(f'<line x1="{X(-STOP)}" y1="{Y(177-STOP)}" x2="{X(-99)}" y2="{Y(177-STOP)}" stroke="#2c7a2c" stroke-width="3"/>')
 o.append(f'<text x="{X(-STOP)-8}" y="{Y(60)}" font-size="13" font-weight="700" fill="#2c7a2c" text-anchor="end">FLOOR STOPS {STOP}" FROM EAST WALL →</text>')
 o.append(f'<text x="{X(-60)}" y="{Y(177-STOP)-28}" font-size="13" font-weight="700" fill="#2c7a2c" text-anchor="middle">FLOOR STOPS {STOP}" FROM SOUTH WALL</text>')
