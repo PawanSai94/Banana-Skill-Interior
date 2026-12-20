@@ -10,7 +10,7 @@
          (same coordinates + dimensions) from the source floor plan.
          ============================================================ -->
 
-    <text x="250" y="-703" font-size="14" font-weight="bold" text-anchor="middle" fill="#111">Airbnb Guest Suite · v8 Sofa Murphy Bed + TV + Private Bath</text>
+    <text x="250" y="-703" font-size="14" font-weight="bold" text-anchor="middle" fill="#111">Airbnb Guest Suite · v8 Murphy + Sofa Combo + TV + Private Bath</text>
 
     <!-- Floor (v2): slate-look porcelain tile, 12" grid -->
     <defs><pattern id="floortile" width="20" height="20" patternUnits="userSpaceOnUse"><rect width="20" height="20" fill="#f4f3f1"/><path d="M20 0 V20 H0" fill="none" stroke="#e2dfda" stroke-width="0.6"/></pattern></defs>
@@ -243,8 +243,8 @@
         <rect x="100" y="-504.7" width="108.3" height="36.7" fill="#F5F2EA" stroke="#6F8460" stroke-width="1.4"/>
         <line x1="154.2" y1="-504.7" x2="154.2" y2="-468" stroke="#6F8460" stroke-width="0.6"/>
         <line x1="146" y1="-500" x2="162" y2="-500" stroke="#2B2B2B" stroke-width="1.4"/>
-        <text x="154.2" y="-488" font-size="7" font-weight="bold" fill="#5d4037" text-anchor="middle">SOFA MURPHY BED</text>
-        <text x="154.2" y="-479" font-size="5.5" fill="#5d4037" text-anchor="middle">queen cabinet 65" × 22"</text>
+        <text x="154.2" y="-488" font-size="7" font-weight="bold" fill="#5d4037" text-anchor="middle">MURPHY + SOFA COMBO</text>
+        <text x="154.2" y="-479" font-size="5.5" fill="#5d4037" text-anchor="middle">wall bed, not a pull-out</text>
         <text x="90" y="-479" font-size="4.6" fill="#5d4037" text-anchor="middle" transform="rotate(-90 90 -479)">shelf</text>
         <text x="218.3" y="-479" font-size="4.6" fill="#5d4037" text-anchor="middle" transform="rotate(-90 218.3 -479)">shelf</text>
         <circle cx="90" cy="-497" r="4" fill="#fff8e1" stroke="#b28704" stroke-width="0.8"/>
@@ -407,8 +407,8 @@
     <!-- ===================== AIRBNB CHECKLIST ===================== -->
     <g id="airbnb-checklist" font-size="6.5" fill="#333">
         <text x="-10" y="-292" font-size="9" font-weight="bold" fill="#5d4037">Guest-suite checklist</text>
-        <text x="-10" y="-280">· Sofa Murphy bed on the south wall: sofa by day, queen folds down over it; 28" at the foot</text>
-        <text x="-10" y="-271">· Sofa-wall beds usually take only ~8-12" mattresses; your 14" likely will not fit</text>
+        <text x="-10" y="-280">· Murphy + sofa combo on the south wall: sofa by day, queen wall bed folds down over it; 28" at foot</text>
+        <text x="-10" y="-271">· Murphy-sofa combos usually take only ~8-12" mattresses; your 14" likely will not fit</text>
         <text x="-10" y="-262">· 55" TV on the north wall (~7.5 ft from the pillows); streaming stick</text>
         <text x="-10" y="-253">· No coffee table in front of the sofa (the bed lands there); use side tables</text>
         <text x="-10" y="-244">· Wardrobe, dresser with coffee + mini fridge, folding luggage rack</text>
